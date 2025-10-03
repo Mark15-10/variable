@@ -10,7 +10,7 @@ new gridjs.Grid({
         
         formatter: (cell, row) => {
             const PersonaID = row.cells[0].data;
-            return gridjs.html(`<a href="./modificardatos.html?parametros=${PersonaID}">link</a`);
+            return gridjs.html(`<a href="./modificardatos.html?parametro=${PersonaID}">link</a`);
          }
         } 
     
